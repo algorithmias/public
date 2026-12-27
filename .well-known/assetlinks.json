@@ -1,18 +1,314 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
-      "package_name": "tech.algorithmia.kora",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_KORA_SHA256_FINGERPRINT"]
+      "package_name": "com.algorithmias.adeptics",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
-      "package_name": "tech.algorithmia.ascala",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_ASCALA_SHA256_FINGERPRINT"]
+      "package_name": "com.algorithmias.aevolve",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.ardis",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.ascala",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.civitas",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.cohive",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.complai",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.cybian",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.encyte",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.finitel",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.focality",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.forge",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.helix",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.kora",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.messian",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.orbital",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.overwatch",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.palirian",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.relegant",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.resonant",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.retenity",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.revend",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.storian",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algorithmias.zencore",
+      "sha256_cert_fingerprints": [
+        "6C:D7:5F:0D:4B:E5:7F:C1:6D:70:A3:6D:3B:05:42:AD:FF:B1:BA:EC:89:5A:A8:09:D0:D8:61:DE:34:C3:C7:3A"
+      ]
     }
   }
 ]
